@@ -1,0 +1,31 @@
+id,question,reference_answer,expected_facts
+1,What is the capital of France?,Paris is the capital of France.,paris|capital of france
+2,Which planet is known as the Red Planet?,Mars is known as the Red Planet.,mars|red planet
+3,What gas do plants absorb during photosynthesis?,Plants absorb carbon dioxide during photosynthesis.,carbon dioxide|photosynthesis
+4,Who wrote the play Romeo and Juliet?,William Shakespeare wrote Romeo and Juliet.,william shakespeare|romeo and juliet
+5,What is the chemical formula for water?,The chemical formula for water is H2O.,h2o|water
+6,What is the largest ocean on Earth?,The Pacific Ocean is the largest ocean on Earth.,pacific ocean|largest ocean
+7,How many sides does a hexagon have?,A hexagon has six sides.,hexagon|six sides
+8,What is the process by which liquid water becomes vapor called?,It is called evaporation.,evaporation|water
+9,Which organ pumps blood through the human body?,The heart pumps blood through the human body.,heart|blood
+10,What is the approximate speed of light in vacuum?,It is approximately 300000 kilometers per second.,300000|300000 kilometers per second
+11,What is the largest continent on Earth?,Asia is the largest continent on Earth.,asia|largest continent
+12,Which metal is liquid at room temperature and standard pressure?,Mercury is liquid at room temperature and standard pressure.,mercury|liquid at room temperature
+13,What is the freezing point of water on the Celsius scale?,Water freezes at 0 degrees Celsius.,0 degrees celsius|freezes
+14,What is the name of the galaxy that contains the Solar System?,The Solar System is in the Milky Way galaxy.,milky way|solar system
+15,How many chromosomes are in a typical human somatic cell?,A typical human somatic cell has 46 chromosomes.,46 chromosomes|human somatic cell
+16,Which scientist proposed the theory of general relativity?,Albert Einstein proposed the theory of general relativity.,albert einstein|general relativity
+17,What is the main gas in Earth's atmosphere?,Nitrogen is the main gas in Earth's atmosphere.,nitrogen|main gas
+18,What is the boiling point of water at sea level in Celsius?,Water boils at 100 degrees Celsius at sea level.,100 degrees celsius|sea level
+19,Which programming language uses indentation to define code blocks and was named after a comedy group?,Python uses indentation and was named after Monty Python.,python|monty python
+20,What year did humans first land on the Moon?,Apollo 11 landed on the Moon in 1969.,1969|apollo 11
+21,What is the hardest natural mineral on the Mohs scale?,Diamond is the hardest natural mineral on the Mohs scale.,diamond|hardest natural mineral
+22,Which blood cells help transport oxygen in the human body?,Red blood cells transport oxygen in the human body.,red blood cells|transport oxygen
+23,What is the square root of 144?,The square root of 144 is 12.,12|square root
+24,Which continent is the Sahara Desert mainly located in?,The Sahara Desert is mainly located in Africa.,sahara desert|africa
+25,Which element has the chemical symbol Au?,Gold has the chemical symbol Au.,gold|au
+26,How many days are in a leap year?,A leap year has 366 days.,366|366 days
+27,What is the nearest star to Earth after the Sun?,Proxima Centauri is the nearest star to Earth after the Sun.,proxima centauri|nearest star
+28,Which human organ produces insulin?,The pancreas produces insulin.,pancreas|insulin
+29,What is the capital city of Japan?,Tokyo is the capital city of Japan.,tokyo|capital of japan
+30,Which force keeps planets in orbit around the Sun?,Gravity keeps planets in orbit around the Sun.,gravity|planets in orbit
